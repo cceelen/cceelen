@@ -1,5 +1,5 @@
 # 💫 About Me:
-👨‍🔧engineer @d-edge
+👨‍🔧 SW engineer
 
 
 ## 🌐 Socials:
